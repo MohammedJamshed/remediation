@@ -1,0 +1,17 @@
+{
+  "name": "security-lab-showcase",
+  "version": "1.0.0",
+  "description": "Interview-ready vulnerable vs safe web security demo for 21 common vulnerabilities.",
+  "main": "src/app.js",
+  "scripts": {
+    "build:epub": "node scripts/build-epub.js && powershell -ExecutionPolicy Bypass -File scripts/package-epub.ps1",
+    "build:gitbook": "node scripts/build-gitbook.js",
+    "build:pages": "node scripts/build-pages.js",
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

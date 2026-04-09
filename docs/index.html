@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Security Lab Showcase</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">Security Lab Docs</p>
+        <h1>21 Vulnerabilities</h1>
+        <p class="muted">Static mobile-friendly docs for GitHub Pages.</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="topic-link is-active" href="./index.html">
+          <span class="topic-index">00</span>
+          <span>Home</span>
+        </a>
+        
+          <a class="topic-link " href="./sql-injection.html">
+            <span class="topic-index">01</span>
+            <span>SQL Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./authentication-vulnerabilities.html">
+            <span class="topic-index">02</span>
+            <span>Authentication Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./path-traversal.html">
+            <span class="topic-index">03</span>
+            <span>Path Traversal</span>
+          </a>
+        
+          <a class="topic-link " href="./command-injection.html">
+            <span class="topic-index">04</span>
+            <span>Command Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./ssrf.html">
+            <span class="topic-index">05</span>
+            <span>SSRF</span>
+          </a>
+        
+          <a class="topic-link " href="./race-condition.html">
+            <span class="topic-index">06</span>
+            <span>Race Condition</span>
+          </a>
+        
+          <a class="topic-link " href="./websockets.html">
+            <span class="topic-index">07</span>
+            <span>WebSockets</span>
+          </a>
+        
+          <a class="topic-link " href="./prototype-pollution.html">
+            <span class="topic-index">08</span>
+            <span>Prototype Pollution</span>
+          </a>
+        
+          <a class="topic-link " href="./graphql.html">
+            <span class="topic-index">09</span>
+            <span>GraphQL</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-deception.html">
+            <span class="topic-index">10</span>
+            <span>Web Cache Deception</span>
+          </a>
+        
+          <a class="topic-link " href="./xss.html">
+            <span class="topic-index">11</span>
+            <span>Cross Site Scripting (XSS)</span>
+          </a>
+        
+          <a class="topic-link " href="./cors-misconfiguration.html">
+            <span class="topic-index">12</span>
+            <span>CORS Misconfiguration</span>
+          </a>
+        
+          <a class="topic-link " href="./xxe-injection.html">
+            <span class="topic-index">13</span>
+            <span>XXE Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./oauth2-issues.html">
+            <span class="topic-index">14</span>
+            <span>OAuth 2.0 Issues</span>
+          </a>
+        
+          <a class="topic-link " href="./http-request-smuggling.html">
+            <span class="topic-index">15</span>
+            <span>HTTP Request Smuggling</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-poisoning.html">
+            <span class="topic-index">16</span>
+            <span>Web Cache Poisoning</span>
+          </a>
+        
+          <a class="topic-link " href="./jwt-vulnerabilities.html">
+            <span class="topic-index">17</span>
+            <span>JWT Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./ssti.html">
+            <span class="topic-index">18</span>
+            <span>Server Side Template Injection (SSTI)</span>
+          </a>
+        
+          <a class="topic-link " href="./dom-based-vulnerabilities.html">
+            <span class="topic-index">19</span>
+            <span>DOM Based Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./http-host-header-attacks.html">
+            <span class="topic-index">20</span>
+            <span>HTTP Host Header Attacks</span>
+          </a>
+        
+          <a class="topic-link " href="./web-llm-attacks.html">
+            <span class="topic-index">21</span>
+            <span>Web LLM Attacks</span>
+          </a>
+        
+      </nav>
+    </aside>
+  
+      <main class="content">
+        
+    <details class="mobile-nav">
+      <summary>Open Vulnerability List</summary>
+      <div class="mobile-nav-panel">
+        
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">Security Lab Docs</p>
+        <h1>21 Vulnerabilities</h1>
+        <p class="muted">Static mobile-friendly docs for GitHub Pages.</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="topic-link is-active" href="./index.html">
+          <span class="topic-index">00</span>
+          <span>Home</span>
+        </a>
+        
+          <a class="topic-link " href="./sql-injection.html">
+            <span class="topic-index">01</span>
+            <span>SQL Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./authentication-vulnerabilities.html">
+            <span class="topic-index">02</span>
+            <span>Authentication Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./path-traversal.html">
+            <span class="topic-index">03</span>
+            <span>Path Traversal</span>
+          </a>
+        
+          <a class="topic-link " href="./command-injection.html">
+            <span class="topic-index">04</span>
+            <span>Command Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./ssrf.html">
+            <span class="topic-index">05</span>
+            <span>SSRF</span>
+          </a>
+        
+          <a class="topic-link " href="./race-condition.html">
+            <span class="topic-index">06</span>
+            <span>Race Condition</span>
+          </a>
+        
+          <a class="topic-link " href="./websockets.html">
+            <span class="topic-index">07</span>
+            <span>WebSockets</span>
+          </a>
+        
+          <a class="topic-link " href="./prototype-pollution.html">
+            <span class="topic-index">08</span>
+            <span>Prototype Pollution</span>
+          </a>
+        
+          <a class="topic-link " href="./graphql.html">
+            <span class="topic-index">09</span>
+            <span>GraphQL</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-deception.html">
+            <span class="topic-index">10</span>
+            <span>Web Cache Deception</span>
+          </a>
+        
+          <a class="topic-link " href="./xss.html">
+            <span class="topic-index">11</span>
+            <span>Cross Site Scripting (XSS)</span>
+          </a>
+        
+          <a class="topic-link " href="./cors-misconfiguration.html">
+            <span class="topic-index">12</span>
+            <span>CORS Misconfiguration</span>
+          </a>
+        
+          <a class="topic-link " href="./xxe-injection.html">
+            <span class="topic-index">13</span>
+            <span>XXE Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./oauth2-issues.html">
+            <span class="topic-index">14</span>
+            <span>OAuth 2.0 Issues</span>
+          </a>
+        
+          <a class="topic-link " href="./http-request-smuggling.html">
+            <span class="topic-index">15</span>
+            <span>HTTP Request Smuggling</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-poisoning.html">
+            <span class="topic-index">16</span>
+            <span>Web Cache Poisoning</span>
+          </a>
+        
+          <a class="topic-link " href="./jwt-vulnerabilities.html">
+            <span class="topic-index">17</span>
+            <span>JWT Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./ssti.html">
+            <span class="topic-index">18</span>
+            <span>Server Side Template Injection (SSTI)</span>
+          </a>
+        
+          <a class="topic-link " href="./dom-based-vulnerabilities.html">
+            <span class="topic-index">19</span>
+            <span>DOM Based Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./http-host-header-attacks.html">
+            <span class="topic-index">20</span>
+            <span>HTTP Host Header Attacks</span>
+          </a>
+        
+          <a class="topic-link " href="./web-llm-attacks.html">
+            <span class="topic-index">21</span>
+            <span>Web LLM Attacks</span>
+          </a>
+        
+      </nav>
+    </aside>
+  
+      </div>
+    </details>
+  
+        
+    <section class="hero">
+      <p class="eyebrow">GitHub Pages Ready</p>
+      <h2>Security Lab Showcase</h2>
+      <p class="hero-copy">A static mobile-friendly documentation site for 21 vulnerabilities, ready to publish anywhere with GitHub Pages.</p>
+    </section>
+    <section class="panel">
+      <div class="panel-header"><h3>How To Publish</h3></div>
+      <ol class="clean-list">
+        <li>Push this repo to GitHub.</li>
+        <li>Open repository Settings, then Pages.</li>
+        <li>Select Deploy from a branch.</li>
+        <li>Choose the main branch and the <code>/docs</code> folder.</li>
+        <li>Save and open the public Pages URL on mobile.</li>
+      </ol>
+    </section>
+    <section class="card-grid">
+      
+        <article class="topic-card">
+          <p class="topic-index">01</p>
+          <h3>SQL Injection</h3>
+          <p>SQL injection happens when user input is merged into a query as code instead of data.</p>
+          <div class="card-actions">
+            <a class="button" href="./sql-injection.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">02</p>
+          <h3>Authentication Vulnerabilities</h3>
+          <p>Authentication flaws show up when login, password, session, or logout behavior is weak.</p>
+          <div class="card-actions">
+            <a class="button" href="./authentication-vulnerabilities.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">03</p>
+          <h3>Path Traversal</h3>
+          <p>Path traversal lets attackers escape the intended folder with values like ../../etc/passwd.</p>
+          <div class="card-actions">
+            <a class="button" href="./path-traversal.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">04</p>
+          <h3>Command Injection</h3>
+          <p>Command injection happens when user input changes the meaning of an OS command.</p>
+          <div class="card-actions">
+            <a class="button" href="./command-injection.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">05</p>
+          <h3>SSRF</h3>
+          <p>Server-side request forgery tricks the server into fetching attacker-chosen URLs, including internal ones.</p>
+          <div class="card-actions">
+            <a class="button" href="./ssrf.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">06</p>
+          <h3>Race Condition</h3>
+          <p>Race conditions appear when two requests act on the same state before the server updates it safely.</p>
+          <div class="card-actions">
+            <a class="button" href="./race-condition.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">07</p>
+          <h3>WebSockets</h3>
+          <p>WebSocket issues appear when connections or messages are trusted too much after the handshake.</p>
+          <div class="card-actions">
+            <a class="button" href="./websockets.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">08</p>
+          <h3>Prototype Pollution</h3>
+          <p>Prototype pollution lets attacker-controlled properties change how many objects behave in JavaScript.</p>
+          <div class="card-actions">
+            <a class="button" href="./prototype-pollution.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">09</p>
+          <h3>GraphQL</h3>
+          <p>GraphQL can be risky when schema discovery, query cost, and resolver authorization are left open.</p>
+          <div class="card-actions">
+            <a class="button" href="./graphql.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">10</p>
+          <h3>Web Cache Deception</h3>
+          <p>Web cache deception tricks intermediaries into storing dynamic private content as if it were static.</p>
+          <div class="card-actions">
+            <a class="button" href="./web-cache-deception.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">11</p>
+          <h3>Cross Site Scripting (XSS)</h3>
+          <p>XSS happens when attacker input reaches HTML or JavaScript without the right encoding or sanitization.</p>
+          <div class="card-actions">
+            <a class="button" href="./xss.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">12</p>
+          <h3>CORS Misconfiguration</h3>
+          <p>CORS becomes dangerous when the server trusts any Origin, especially together with credentials.</p>
+          <div class="card-actions">
+            <a class="button" href="./cors-misconfiguration.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">13</p>
+          <h3>XXE Injection</h3>
+          <p>XML external entity attacks abuse XML parser features to read files or trigger outbound requests.</p>
+          <div class="card-actions">
+            <a class="button" href="./xxe-injection.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">14</p>
+          <h3>OAuth 2.0 Issues</h3>
+          <p>OAuth bugs often come from weak redirect URI checks, missing state validation, or weak token handling.</p>
+          <div class="card-actions">
+            <a class="button" href="./oauth2-issues.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">15</p>
+          <h3>HTTP Request Smuggling</h3>
+          <p>Request smuggling abuses parsing differences between front-end and back-end servers to hide a second request.</p>
+          <div class="card-actions">
+            <a class="button" href="./http-request-smuggling.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">16</p>
+          <h3>Web Cache Poisoning</h3>
+          <p>Web cache poisoning happens when attacker-controlled input changes a cacheable response seen by other users.</p>
+          <div class="card-actions">
+            <a class="button" href="./web-cache-poisoning.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">17</p>
+          <h3>JWT Vulnerabilities</h3>
+          <p>JWT issues arise when the server trusts weak algorithms, ignores claims, or handles signing secrets poorly.</p>
+          <div class="card-actions">
+            <a class="button" href="./jwt-vulnerabilities.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">18</p>
+          <h3>Server Side Template Injection (SSTI)</h3>
+          <p>SSTI happens when user input is treated as part of a server-side template instead of plain data.</p>
+          <div class="card-actions">
+            <a class="button" href="./ssti.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">19</p>
+          <h3>DOM Based Vulnerabilities</h3>
+          <p>DOM-based flaws occur in the browser when client-side code moves attacker input into unsafe DOM sinks.</p>
+          <div class="card-actions">
+            <a class="button" href="./dom-based-vulnerabilities.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">20</p>
+          <h3>HTTP Host Header Attacks</h3>
+          <p>Host header attacks happen when the app trusts the Host header for security decisions or generated links.</p>
+          <div class="card-actions">
+            <a class="button" href="./http-host-header-attacks.html">Open Topic</a>
+          </div>
+        </article>
+      
+        <article class="topic-card">
+          <p class="topic-index">21</p>
+          <h3>Web LLM Attacks</h3>
+          <p>LLM integrations become risky when prompts, tools, or connected data sources can be manipulated by untrusted input.</p>
+          <div class="card-actions">
+            <a class="button" href="./web-llm-attacks.html">Open Topic</a>
+          </div>
+        </article>
+      
+    </section>
+  
+      </main>
+    </div>
+  </body>
+</html>

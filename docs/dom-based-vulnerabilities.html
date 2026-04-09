@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DOM Based Vulnerabilities</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">Security Lab Docs</p>
+        <h1>21 Vulnerabilities</h1>
+        <p class="muted">Static mobile-friendly docs for GitHub Pages.</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="topic-link " href="./index.html">
+          <span class="topic-index">00</span>
+          <span>Home</span>
+        </a>
+        
+          <a class="topic-link " href="./sql-injection.html">
+            <span class="topic-index">01</span>
+            <span>SQL Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./authentication-vulnerabilities.html">
+            <span class="topic-index">02</span>
+            <span>Authentication Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./path-traversal.html">
+            <span class="topic-index">03</span>
+            <span>Path Traversal</span>
+          </a>
+        
+          <a class="topic-link " href="./command-injection.html">
+            <span class="topic-index">04</span>
+            <span>Command Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./ssrf.html">
+            <span class="topic-index">05</span>
+            <span>SSRF</span>
+          </a>
+        
+          <a class="topic-link " href="./race-condition.html">
+            <span class="topic-index">06</span>
+            <span>Race Condition</span>
+          </a>
+        
+          <a class="topic-link " href="./websockets.html">
+            <span class="topic-index">07</span>
+            <span>WebSockets</span>
+          </a>
+        
+          <a class="topic-link " href="./prototype-pollution.html">
+            <span class="topic-index">08</span>
+            <span>Prototype Pollution</span>
+          </a>
+        
+          <a class="topic-link " href="./graphql.html">
+            <span class="topic-index">09</span>
+            <span>GraphQL</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-deception.html">
+            <span class="topic-index">10</span>
+            <span>Web Cache Deception</span>
+          </a>
+        
+          <a class="topic-link " href="./xss.html">
+            <span class="topic-index">11</span>
+            <span>Cross Site Scripting (XSS)</span>
+          </a>
+        
+          <a class="topic-link " href="./cors-misconfiguration.html">
+            <span class="topic-index">12</span>
+            <span>CORS Misconfiguration</span>
+          </a>
+        
+          <a class="topic-link " href="./xxe-injection.html">
+            <span class="topic-index">13</span>
+            <span>XXE Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./oauth2-issues.html">
+            <span class="topic-index">14</span>
+            <span>OAuth 2.0 Issues</span>
+          </a>
+        
+          <a class="topic-link " href="./http-request-smuggling.html">
+            <span class="topic-index">15</span>
+            <span>HTTP Request Smuggling</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-poisoning.html">
+            <span class="topic-index">16</span>
+            <span>Web Cache Poisoning</span>
+          </a>
+        
+          <a class="topic-link " href="./jwt-vulnerabilities.html">
+            <span class="topic-index">17</span>
+            <span>JWT Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./ssti.html">
+            <span class="topic-index">18</span>
+            <span>Server Side Template Injection (SSTI)</span>
+          </a>
+        
+          <a class="topic-link is-active" href="./dom-based-vulnerabilities.html">
+            <span class="topic-index">19</span>
+            <span>DOM Based Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./http-host-header-attacks.html">
+            <span class="topic-index">20</span>
+            <span>HTTP Host Header Attacks</span>
+          </a>
+        
+          <a class="topic-link " href="./web-llm-attacks.html">
+            <span class="topic-index">21</span>
+            <span>Web LLM Attacks</span>
+          </a>
+        
+      </nav>
+    </aside>
+  
+      <main class="content">
+        
+    <details class="mobile-nav">
+      <summary>Open Vulnerability List</summary>
+      <div class="mobile-nav-panel">
+        
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">Security Lab Docs</p>
+        <h1>21 Vulnerabilities</h1>
+        <p class="muted">Static mobile-friendly docs for GitHub Pages.</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="topic-link " href="./index.html">
+          <span class="topic-index">00</span>
+          <span>Home</span>
+        </a>
+        
+          <a class="topic-link " href="./sql-injection.html">
+            <span class="topic-index">01</span>
+            <span>SQL Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./authentication-vulnerabilities.html">
+            <span class="topic-index">02</span>
+            <span>Authentication Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./path-traversal.html">
+            <span class="topic-index">03</span>
+            <span>Path Traversal</span>
+          </a>
+        
+          <a class="topic-link " href="./command-injection.html">
+            <span class="topic-index">04</span>
+            <span>Command Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./ssrf.html">
+            <span class="topic-index">05</span>
+            <span>SSRF</span>
+          </a>
+        
+          <a class="topic-link " href="./race-condition.html">
+            <span class="topic-index">06</span>
+            <span>Race Condition</span>
+          </a>
+        
+          <a class="topic-link " href="./websockets.html">
+            <span class="topic-index">07</span>
+            <span>WebSockets</span>
+          </a>
+        
+          <a class="topic-link " href="./prototype-pollution.html">
+            <span class="topic-index">08</span>
+            <span>Prototype Pollution</span>
+          </a>
+        
+          <a class="topic-link " href="./graphql.html">
+            <span class="topic-index">09</span>
+            <span>GraphQL</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-deception.html">
+            <span class="topic-index">10</span>
+            <span>Web Cache Deception</span>
+          </a>
+        
+          <a class="topic-link " href="./xss.html">
+            <span class="topic-index">11</span>
+            <span>Cross Site Scripting (XSS)</span>
+          </a>
+        
+          <a class="topic-link " href="./cors-misconfiguration.html">
+            <span class="topic-index">12</span>
+            <span>CORS Misconfiguration</span>
+          </a>
+        
+          <a class="topic-link " href="./xxe-injection.html">
+            <span class="topic-index">13</span>
+            <span>XXE Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./oauth2-issues.html">
+            <span class="topic-index">14</span>
+            <span>OAuth 2.0 Issues</span>
+          </a>
+        
+          <a class="topic-link " href="./http-request-smuggling.html">
+            <span class="topic-index">15</span>
+            <span>HTTP Request Smuggling</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-poisoning.html">
+            <span class="topic-index">16</span>
+            <span>Web Cache Poisoning</span>
+          </a>
+        
+          <a class="topic-link " href="./jwt-vulnerabilities.html">
+            <span class="topic-index">17</span>
+            <span>JWT Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./ssti.html">
+            <span class="topic-index">18</span>
+            <span>Server Side Template Injection (SSTI)</span>
+          </a>
+        
+          <a class="topic-link is-active" href="./dom-based-vulnerabilities.html">
+            <span class="topic-index">19</span>
+            <span>DOM Based Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./http-host-header-attacks.html">
+            <span class="topic-index">20</span>
+            <span>HTTP Host Header Attacks</span>
+          </a>
+        
+          <a class="topic-link " href="./web-llm-attacks.html">
+            <span class="topic-index">21</span>
+            <span>Web LLM Attacks</span>
+          </a>
+        
+      </nav>
+    </aside>
+  
+      </div>
+    </details>
+  
+        
+    
+    <section class="hero">
+      <p class="eyebrow">Browser Security</p>
+      <h2>DOM Based Vulnerabilities</h2>
+      <p class="hero-copy">DOM-based flaws occur in the browser when client-side code moves attacker input into unsafe DOM sinks.</p>
+    </section>
+  
+    <section class="grid two-up">
+      
+    <article class="panel">
+      <div class="panel-header"><h3>What To Try</h3></div>
+      <ul class="clean-list">
+        <li>Put a payload in location.hash or location.search and watch the client script reflect it.</li><li>Explain that the server may never see the attack because it happens in the browser.</li><li>Mention CSP as a backup control.</li>
+      </ul>
+    </article>
+  
+      
+    <article class="panel">
+      <div class="panel-header"><h3>What Changed In Safe Code</h3></div>
+      <ul class="clean-list">
+        <li>The safe code sanitizes browser-controlled input first.</li><li>It uses textContent instead of innerHTML.</li><li>A CSP reduces impact if a sink is missed.</li>
+      </ul>
+    </article>
+  
+    </section>
+    <section class="grid compare-grid">
+      <article class="panel">
+        <div class="panel-header"><h3>Vulnerable Source</h3><span class="status danger">Unsafe</span></div>
+        <p class="panel-copy">The script copies the URL hash directly into innerHTML.</p>
+        
+    <div class="code-block" data-language="html">
+      <div class="code-line"><span class="line-no">1</span><code>&lt;div id=&quot;status&quot;&gt;&lt;/div&gt;</code></div><div class="code-line"><span class="line-no">2</span><code>&lt;script&gt;</code></div><div class="code-line is-highlighted"><span class="line-no">3</span><code>  document.getElementById(&quot;status&quot;).innerHTML = location.hash.slice(1);</code></div><div class="code-line"><span class="line-no">4</span><code>&lt;/script&gt;</code></div>
+    </div>
+  
+      </article>
+      <article class="panel">
+        <div class="panel-header"><h3>Safe Source</h3><span class="status success">Defended</span></div>
+        <p class="panel-copy">The safe script treats the value as text, not markup.</p>
+        
+    <div class="code-block" data-language="html">
+      <div class="code-line is-highlighted"><span class="line-no">1</span><code>&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#39;self&#39;; script-src &#39;self&#39;&quot;&gt;</code></div><div class="code-line"><span class="line-no">2</span><code>&lt;div id=&quot;status&quot;&gt;&lt;/div&gt;</code></div><div class="code-line"><span class="line-no">3</span><code>&lt;script&gt;</code></div><div class="code-line is-highlighted"><span class="line-no">4</span><code>  const value = sanitizeText(location.hash.slice(1));</code></div><div class="code-line"><span class="line-no">5</span><code>  document.getElementById(&quot;status&quot;).textContent = value;</code></div><div class="code-line"><span class="line-no">6</span><code>&lt;/script&gt;</code></div>
+    </div>
+  
+      </article>
+    </section>
+    
+    <section class="panel">
+      <div class="panel-header"><h3>Jargon, In Plain English</h3></div>
+      <div class="glossary">
+        
+          <article class="glossary-item">
+            <h4>DOM sink</h4>
+            <p>A browser API that consumes data and can turn it into code or markup.</p>
+          </article>
+        
+          <article class="glossary-item">
+            <h4>Client-side input</h4>
+            <p>Data from the URL, storage, postMessage, or another browser-controlled source.</p>
+          </article>
+        
+          <article class="glossary-item">
+            <h4>Safe DOM API</h4>
+            <p>An API like textContent used with validated values.</p>
+          </article>
+        
+      </div>
+    </section>
+  
+  
+      </main>
+    </div>
+  </body>
+</html>

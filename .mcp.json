@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "kali-security-lab": {
+      "command": "python3",
+      "args": [
+        "C:\\Users\\mdjam\\Downloads\\MCP-Kali-Server-main\\MCP-Kali-Server-main\\client.py",
+        "--server",
+        "http://192.168.19.128:5000/"
+      ],
+      "description": "MCP Kali Server",
+      "timeout": 300
+    },
+    "kali": {
+      "command": "ssh",
+      "args": [
+        "-T",
+        "-i",
+        "C:/Users/mdjam/.ssh/kali_key",
+        "-o",
+        "StrictHostKeyChecking=no",
+        "kali@192.168.19.128",
+        "zsh --no-rcs -c 'python3 /opt/kali-mcp/server.py'"
+      ]
+    }
+  }
+}

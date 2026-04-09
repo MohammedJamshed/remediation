@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Path Traversal</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">Security Lab Docs</p>
+        <h1>21 Vulnerabilities</h1>
+        <p class="muted">Static mobile-friendly docs for GitHub Pages.</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="topic-link " href="./index.html">
+          <span class="topic-index">00</span>
+          <span>Home</span>
+        </a>
+        
+          <a class="topic-link " href="./sql-injection.html">
+            <span class="topic-index">01</span>
+            <span>SQL Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./authentication-vulnerabilities.html">
+            <span class="topic-index">02</span>
+            <span>Authentication Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link is-active" href="./path-traversal.html">
+            <span class="topic-index">03</span>
+            <span>Path Traversal</span>
+          </a>
+        
+          <a class="topic-link " href="./command-injection.html">
+            <span class="topic-index">04</span>
+            <span>Command Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./ssrf.html">
+            <span class="topic-index">05</span>
+            <span>SSRF</span>
+          </a>
+        
+          <a class="topic-link " href="./race-condition.html">
+            <span class="topic-index">06</span>
+            <span>Race Condition</span>
+          </a>
+        
+          <a class="topic-link " href="./websockets.html">
+            <span class="topic-index">07</span>
+            <span>WebSockets</span>
+          </a>
+        
+          <a class="topic-link " href="./prototype-pollution.html">
+            <span class="topic-index">08</span>
+            <span>Prototype Pollution</span>
+          </a>
+        
+          <a class="topic-link " href="./graphql.html">
+            <span class="topic-index">09</span>
+            <span>GraphQL</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-deception.html">
+            <span class="topic-index">10</span>
+            <span>Web Cache Deception</span>
+          </a>
+        
+          <a class="topic-link " href="./xss.html">
+            <span class="topic-index">11</span>
+            <span>Cross Site Scripting (XSS)</span>
+          </a>
+        
+          <a class="topic-link " href="./cors-misconfiguration.html">
+            <span class="topic-index">12</span>
+            <span>CORS Misconfiguration</span>
+          </a>
+        
+          <a class="topic-link " href="./xxe-injection.html">
+            <span class="topic-index">13</span>
+            <span>XXE Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./oauth2-issues.html">
+            <span class="topic-index">14</span>
+            <span>OAuth 2.0 Issues</span>
+          </a>
+        
+          <a class="topic-link " href="./http-request-smuggling.html">
+            <span class="topic-index">15</span>
+            <span>HTTP Request Smuggling</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-poisoning.html">
+            <span class="topic-index">16</span>
+            <span>Web Cache Poisoning</span>
+          </a>
+        
+          <a class="topic-link " href="./jwt-vulnerabilities.html">
+            <span class="topic-index">17</span>
+            <span>JWT Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./ssti.html">
+            <span class="topic-index">18</span>
+            <span>Server Side Template Injection (SSTI)</span>
+          </a>
+        
+          <a class="topic-link " href="./dom-based-vulnerabilities.html">
+            <span class="topic-index">19</span>
+            <span>DOM Based Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./http-host-header-attacks.html">
+            <span class="topic-index">20</span>
+            <span>HTTP Host Header Attacks</span>
+          </a>
+        
+          <a class="topic-link " href="./web-llm-attacks.html">
+            <span class="topic-index">21</span>
+            <span>Web LLM Attacks</span>
+          </a>
+        
+      </nav>
+    </aside>
+  
+      <main class="content">
+        
+    <details class="mobile-nav">
+      <summary>Open Vulnerability List</summary>
+      <div class="mobile-nav-panel">
+        
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">Security Lab Docs</p>
+        <h1>21 Vulnerabilities</h1>
+        <p class="muted">Static mobile-friendly docs for GitHub Pages.</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="topic-link " href="./index.html">
+          <span class="topic-index">00</span>
+          <span>Home</span>
+        </a>
+        
+          <a class="topic-link " href="./sql-injection.html">
+            <span class="topic-index">01</span>
+            <span>SQL Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./authentication-vulnerabilities.html">
+            <span class="topic-index">02</span>
+            <span>Authentication Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link is-active" href="./path-traversal.html">
+            <span class="topic-index">03</span>
+            <span>Path Traversal</span>
+          </a>
+        
+          <a class="topic-link " href="./command-injection.html">
+            <span class="topic-index">04</span>
+            <span>Command Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./ssrf.html">
+            <span class="topic-index">05</span>
+            <span>SSRF</span>
+          </a>
+        
+          <a class="topic-link " href="./race-condition.html">
+            <span class="topic-index">06</span>
+            <span>Race Condition</span>
+          </a>
+        
+          <a class="topic-link " href="./websockets.html">
+            <span class="topic-index">07</span>
+            <span>WebSockets</span>
+          </a>
+        
+          <a class="topic-link " href="./prototype-pollution.html">
+            <span class="topic-index">08</span>
+            <span>Prototype Pollution</span>
+          </a>
+        
+          <a class="topic-link " href="./graphql.html">
+            <span class="topic-index">09</span>
+            <span>GraphQL</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-deception.html">
+            <span class="topic-index">10</span>
+            <span>Web Cache Deception</span>
+          </a>
+        
+          <a class="topic-link " href="./xss.html">
+            <span class="topic-index">11</span>
+            <span>Cross Site Scripting (XSS)</span>
+          </a>
+        
+          <a class="topic-link " href="./cors-misconfiguration.html">
+            <span class="topic-index">12</span>
+            <span>CORS Misconfiguration</span>
+          </a>
+        
+          <a class="topic-link " href="./xxe-injection.html">
+            <span class="topic-index">13</span>
+            <span>XXE Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./oauth2-issues.html">
+            <span class="topic-index">14</span>
+            <span>OAuth 2.0 Issues</span>
+          </a>
+        
+          <a class="topic-link " href="./http-request-smuggling.html">
+            <span class="topic-index">15</span>
+            <span>HTTP Request Smuggling</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-poisoning.html">
+            <span class="topic-index">16</span>
+            <span>Web Cache Poisoning</span>
+          </a>
+        
+          <a class="topic-link " href="./jwt-vulnerabilities.html">
+            <span class="topic-index">17</span>
+            <span>JWT Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./ssti.html">
+            <span class="topic-index">18</span>
+            <span>Server Side Template Injection (SSTI)</span>
+          </a>
+        
+          <a class="topic-link " href="./dom-based-vulnerabilities.html">
+            <span class="topic-index">19</span>
+            <span>DOM Based Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./http-host-header-attacks.html">
+            <span class="topic-index">20</span>
+            <span>HTTP Host Header Attacks</span>
+          </a>
+        
+          <a class="topic-link " href="./web-llm-attacks.html">
+            <span class="topic-index">21</span>
+            <span>Web LLM Attacks</span>
+          </a>
+        
+      </nav>
+    </aside>
+  
+      </div>
+    </details>
+  
+        
+    
+    <section class="hero">
+      <p class="eyebrow">File Access</p>
+      <h2>Path Traversal</h2>
+      <p class="hero-copy">Path traversal lets attackers escape the intended folder with values like ../../etc/passwd.</p>
+    </section>
+  
+    <section class="grid two-up">
+      
+    <article class="panel">
+      <div class="panel-header"><h3>What To Try</h3></div>
+      <ul class="clean-list">
+        <li>Try ../../windows/win.ini or ../../etc/passwd in the file parameter.</li><li>Show that direct user input reaches the file system call.</li><li>Explain that high OS privilege increases impact.</li>
+      </ul>
+    </article>
+  
+      
+    <article class="panel">
+      <div class="panel-header"><h3>What Changed In Safe Code</h3></div>
+      <ul class="clean-list">
+        <li>The safe code resolves the path and ensures it stays in the intended base directory.</li><li>It only serves known files from an allowlist.</li><li>The process should run with low OS privileges.</li>
+      </ul>
+    </article>
+  
+    </section>
+    <section class="grid compare-grid">
+      <article class="panel">
+        <div class="panel-header"><h3>Vulnerable Source</h3><span class="status danger">Unsafe</span></div>
+        <p class="panel-copy">The file path is built directly from user input.</p>
+        
+    <div class="code-block" data-language="js">
+      <div class="code-line"><span class="line-no">1</span><code>app.get(&quot;/download&quot;, (req, res) =&gt; {</code></div><div class="code-line is-highlighted"><span class="line-no">2</span><code>  const filePath = path.join(__dirname, &quot;docs&quot;, req.query.file);</code></div><div class="code-line is-highlighted"><span class="line-no">3</span><code>  res.sendFile(filePath);</code></div><div class="code-line"><span class="line-no">4</span><code>});</code></div>
+    </div>
+  
+      </article>
+      <article class="panel">
+        <div class="panel-header"><h3>Safe Source</h3><span class="status success">Defended</span></div>
+        <p class="panel-copy">The safe version normalizes, validates, and allowlists the file.</p>
+        
+    <div class="code-block" data-language="js">
+      <div class="code-line is-highlighted"><span class="line-no">1</span><code>app.get(&quot;/download&quot;, (req, res) =&gt; {</code></div><div class="code-line is-highlighted"><span class="line-no">2</span><code>  const allowed = new Set([&quot;guide.pdf&quot;, &quot;policy.pdf&quot;]);</code></div><div class="code-line"><span class="line-no">3</span><code>  if (!allowed.has(req.query.file)) return res.status(400).send(&quot;blocked&quot;);</code></div><div class="code-line is-highlighted"><span class="line-no">4</span><code>  const baseDir = path.join(__dirname, &quot;docs&quot;);</code></div><div class="code-line is-highlighted"><span class="line-no">5</span><code>  const resolved = path.resolve(baseDir, req.query.file);</code></div><div class="code-line"><span class="line-no">6</span><code>  if (!resolved.startsWith(baseDir)) return res.status(400).send(&quot;blocked&quot;);</code></div><div class="code-line"><span class="line-no">7</span><code>  res.sendFile(resolved);</code></div><div class="code-line"><span class="line-no">8</span><code>});</code></div>
+    </div>
+  
+      </article>
+    </section>
+    
+    <section class="panel">
+      <div class="panel-header"><h3>Jargon, In Plain English</h3></div>
+      <div class="glossary">
+        
+          <article class="glossary-item">
+            <h4>Normalize</h4>
+            <p>Convert a path into a standard form before checking it.</p>
+          </article>
+        
+          <article class="glossary-item">
+            <h4>Allowlist</h4>
+            <p>A list of known-good files or folders the app permits.</p>
+          </article>
+        
+          <article class="glossary-item">
+            <h4>OS privilege</h4>
+            <p>The operating system permissions granted to the process.</p>
+          </article>
+        
+      </div>
+    </section>
+  
+  
+      </main>
+    </div>
+  </body>
+</html>

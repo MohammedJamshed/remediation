@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SQL Injection</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">Security Lab Docs</p>
+        <h1>21 Vulnerabilities</h1>
+        <p class="muted">Static mobile-friendly docs for GitHub Pages.</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="topic-link " href="./index.html">
+          <span class="topic-index">00</span>
+          <span>Home</span>
+        </a>
+        
+          <a class="topic-link is-active" href="./sql-injection.html">
+            <span class="topic-index">01</span>
+            <span>SQL Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./authentication-vulnerabilities.html">
+            <span class="topic-index">02</span>
+            <span>Authentication Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./path-traversal.html">
+            <span class="topic-index">03</span>
+            <span>Path Traversal</span>
+          </a>
+        
+          <a class="topic-link " href="./command-injection.html">
+            <span class="topic-index">04</span>
+            <span>Command Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./ssrf.html">
+            <span class="topic-index">05</span>
+            <span>SSRF</span>
+          </a>
+        
+          <a class="topic-link " href="./race-condition.html">
+            <span class="topic-index">06</span>
+            <span>Race Condition</span>
+          </a>
+        
+          <a class="topic-link " href="./websockets.html">
+            <span class="topic-index">07</span>
+            <span>WebSockets</span>
+          </a>
+        
+          <a class="topic-link " href="./prototype-pollution.html">
+            <span class="topic-index">08</span>
+            <span>Prototype Pollution</span>
+          </a>
+        
+          <a class="topic-link " href="./graphql.html">
+            <span class="topic-index">09</span>
+            <span>GraphQL</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-deception.html">
+            <span class="topic-index">10</span>
+            <span>Web Cache Deception</span>
+          </a>
+        
+          <a class="topic-link " href="./xss.html">
+            <span class="topic-index">11</span>
+            <span>Cross Site Scripting (XSS)</span>
+          </a>
+        
+          <a class="topic-link " href="./cors-misconfiguration.html">
+            <span class="topic-index">12</span>
+            <span>CORS Misconfiguration</span>
+          </a>
+        
+          <a class="topic-link " href="./xxe-injection.html">
+            <span class="topic-index">13</span>
+            <span>XXE Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./oauth2-issues.html">
+            <span class="topic-index">14</span>
+            <span>OAuth 2.0 Issues</span>
+          </a>
+        
+          <a class="topic-link " href="./http-request-smuggling.html">
+            <span class="topic-index">15</span>
+            <span>HTTP Request Smuggling</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-poisoning.html">
+            <span class="topic-index">16</span>
+            <span>Web Cache Poisoning</span>
+          </a>
+        
+          <a class="topic-link " href="./jwt-vulnerabilities.html">
+            <span class="topic-index">17</span>
+            <span>JWT Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./ssti.html">
+            <span class="topic-index">18</span>
+            <span>Server Side Template Injection (SSTI)</span>
+          </a>
+        
+          <a class="topic-link " href="./dom-based-vulnerabilities.html">
+            <span class="topic-index">19</span>
+            <span>DOM Based Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./http-host-header-attacks.html">
+            <span class="topic-index">20</span>
+            <span>HTTP Host Header Attacks</span>
+          </a>
+        
+          <a class="topic-link " href="./web-llm-attacks.html">
+            <span class="topic-index">21</span>
+            <span>Web LLM Attacks</span>
+          </a>
+        
+      </nav>
+    </aside>
+  
+      <main class="content">
+        
+    <details class="mobile-nav">
+      <summary>Open Vulnerability List</summary>
+      <div class="mobile-nav-panel">
+        
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">Security Lab Docs</p>
+        <h1>21 Vulnerabilities</h1>
+        <p class="muted">Static mobile-friendly docs for GitHub Pages.</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="topic-link " href="./index.html">
+          <span class="topic-index">00</span>
+          <span>Home</span>
+        </a>
+        
+          <a class="topic-link is-active" href="./sql-injection.html">
+            <span class="topic-index">01</span>
+            <span>SQL Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./authentication-vulnerabilities.html">
+            <span class="topic-index">02</span>
+            <span>Authentication Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./path-traversal.html">
+            <span class="topic-index">03</span>
+            <span>Path Traversal</span>
+          </a>
+        
+          <a class="topic-link " href="./command-injection.html">
+            <span class="topic-index">04</span>
+            <span>Command Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./ssrf.html">
+            <span class="topic-index">05</span>
+            <span>SSRF</span>
+          </a>
+        
+          <a class="topic-link " href="./race-condition.html">
+            <span class="topic-index">06</span>
+            <span>Race Condition</span>
+          </a>
+        
+          <a class="topic-link " href="./websockets.html">
+            <span class="topic-index">07</span>
+            <span>WebSockets</span>
+          </a>
+        
+          <a class="topic-link " href="./prototype-pollution.html">
+            <span class="topic-index">08</span>
+            <span>Prototype Pollution</span>
+          </a>
+        
+          <a class="topic-link " href="./graphql.html">
+            <span class="topic-index">09</span>
+            <span>GraphQL</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-deception.html">
+            <span class="topic-index">10</span>
+            <span>Web Cache Deception</span>
+          </a>
+        
+          <a class="topic-link " href="./xss.html">
+            <span class="topic-index">11</span>
+            <span>Cross Site Scripting (XSS)</span>
+          </a>
+        
+          <a class="topic-link " href="./cors-misconfiguration.html">
+            <span class="topic-index">12</span>
+            <span>CORS Misconfiguration</span>
+          </a>
+        
+          <a class="topic-link " href="./xxe-injection.html">
+            <span class="topic-index">13</span>
+            <span>XXE Injection</span>
+          </a>
+        
+          <a class="topic-link " href="./oauth2-issues.html">
+            <span class="topic-index">14</span>
+            <span>OAuth 2.0 Issues</span>
+          </a>
+        
+          <a class="topic-link " href="./http-request-smuggling.html">
+            <span class="topic-index">15</span>
+            <span>HTTP Request Smuggling</span>
+          </a>
+        
+          <a class="topic-link " href="./web-cache-poisoning.html">
+            <span class="topic-index">16</span>
+            <span>Web Cache Poisoning</span>
+          </a>
+        
+          <a class="topic-link " href="./jwt-vulnerabilities.html">
+            <span class="topic-index">17</span>
+            <span>JWT Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./ssti.html">
+            <span class="topic-index">18</span>
+            <span>Server Side Template Injection (SSTI)</span>
+          </a>
+        
+          <a class="topic-link " href="./dom-based-vulnerabilities.html">
+            <span class="topic-index">19</span>
+            <span>DOM Based Vulnerabilities</span>
+          </a>
+        
+          <a class="topic-link " href="./http-host-header-attacks.html">
+            <span class="topic-index">20</span>
+            <span>HTTP Host Header Attacks</span>
+          </a>
+        
+          <a class="topic-link " href="./web-llm-attacks.html">
+            <span class="topic-index">21</span>
+            <span>Web LLM Attacks</span>
+          </a>
+        
+      </nav>
+    </aside>
+  
+      </div>
+    </details>
+  
+        
+    
+    <section class="hero">
+      <p class="eyebrow">Input Handling</p>
+      <h2>SQL Injection</h2>
+      <p class="hero-copy">SQL injection happens when user input is merged into a query as code instead of data.</p>
+    </section>
+  
+    <section class="grid two-up">
+      
+    <article class="panel">
+      <div class="panel-header"><h3>What To Try</h3></div>
+      <ul class="clean-list">
+        <li>Use payloads like &#39; OR &#39;1&#39;=&#39;1 to explain how the WHERE clause is broken.</li><li>Point out that attacker text becomes SQL syntax in the vulnerable query.</li><li>Mention that broad DB permissions make successful injection worse.</li>
+      </ul>
+    </article>
+  
+      
+    <article class="panel">
+      <div class="panel-header"><h3>What Changed In Safe Code</h3></div>
+      <ul class="clean-list">
+        <li>The safe code uses placeholders instead of concatenating raw input.</li><li>The DB account is read-only for this flow.</li><li>Input is validated before the query runs.</li>
+      </ul>
+    </article>
+  
+    </section>
+    <section class="grid compare-grid">
+      <article class="panel">
+        <div class="panel-header"><h3>Vulnerable Source</h3><span class="status danger">Unsafe</span></div>
+        <p class="panel-copy">The user values are appended directly into the SQL string.</p>
+        
+    <div class="code-block" data-language="js">
+      <div class="code-line"><span class="line-no">1</span><code>app.post(&quot;/login&quot;, async (req, res) =&gt; {</code></div><div class="code-line is-highlighted"><span class="line-no">2</span><code>  const query = &quot;SELECT * FROM users WHERE email = &#39;&quot; + req.body.email + &quot;&#39; AND password = &#39;&quot; + req.body.password + &quot;&#39;&quot;;</code></div><div class="code-line is-highlighted"><span class="line-no">3</span><code>  const rows = await db.query(query);</code></div><div class="code-line"><span class="line-no">4</span><code>  res.json({ ok: rows.length &gt; 0 });</code></div><div class="code-line"><span class="line-no">5</span><code>});</code></div>
+    </div>
+  
+      </article>
+      <article class="panel">
+        <div class="panel-header"><h3>Safe Source</h3><span class="status success">Defended</span></div>
+        <p class="panel-copy">The safe version keeps the SQL fixed and sends input separately as data.</p>
+        
+    <div class="code-block" data-language="js">
+      <div class="code-line"><span class="line-no">1</span><code>app.post(&quot;/login&quot;, async (req, res) =&gt; {</code></div><div class="code-line is-highlighted"><span class="line-no">2</span><code>  const email = validateEmail(req.body.email);</code></div><div class="code-line is-highlighted"><span class="line-no">3</span><code>  const sql = &quot;SELECT id, password_hash FROM users WHERE email = ? LIMIT 1&quot;;</code></div><div class="code-line is-highlighted"><span class="line-no">4</span><code>  const rows = await readonlyDb.execute(sql, [email]);</code></div><div class="code-line"><span class="line-no">5</span><code>  res.json({ ok: rows.length &gt; 0 });</code></div><div class="code-line"><span class="line-no">6</span><code>});</code></div>
+    </div>
+  
+      </article>
+    </section>
+    
+    <section class="panel">
+      <div class="panel-header"><h3>Jargon, In Plain English</h3></div>
+      <div class="glossary">
+        
+          <article class="glossary-item">
+            <h4>Parameterized query</h4>
+            <p>A query where placeholders are fixed first and user input is sent separately as plain data.</p>
+          </article>
+        
+          <article class="glossary-item">
+            <h4>Dynamic SQL concatenation</h4>
+            <p>Building a query by joining strings, often with untrusted input.</p>
+          </article>
+        
+          <article class="glossary-item">
+            <h4>Least privilege</h4>
+            <p>Giving the database account only the minimum permissions it actually needs.</p>
+          </article>
+        
+      </div>
+    </section>
+  
+  
+      </main>
+    </div>
+  </body>
+</html>
